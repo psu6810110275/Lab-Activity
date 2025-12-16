@@ -31,4 +31,4 @@ const NoteForm = ({ onAdd }: NoteFormProps) => {
   );
 };
 
-export default NoteForm;
+export default NoteForm ;
